@@ -43,7 +43,10 @@
       "months": 12,
       "title": "Yearly"
     },
-    "pro-1m": {}
+    "pro-1m": {
+      "months": 12,
+      "title": "Yearly"
+    }
   },
   "recommended_plan": "six-months",
   "latest_version": 1,
