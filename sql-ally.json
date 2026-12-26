@@ -42,10 +42,6 @@
     "yearly": {
       "months": 12,
       "title": "Yearly"
-    },
-    "pro-1m": {
-      "months": 12,
-      "title": "Yearly"
     }
   },
   "recommended_plan": "six-months",
